@@ -1256,7 +1256,8 @@ class Action:
         try:
             resp = await self.c.request(
                 method,
-                httpx.URL(url=path, params=params),
+                path,
+                params=params,
                 json=payload,
                 timeout=timeout,
             )
